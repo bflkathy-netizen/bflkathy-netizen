@@ -12,9 +12,8 @@
 
 ## 🛠️ Compétences techniques
 
-**Électronique**
-
-`Électronique analogique et numérique` `Instrumentation` `Acquisition de données` `Capteurs` `Étalonnage` `Validation de capteurs`
+**Électronique**                                       
+    `Électronique analogique et numérique` `Instrumentation` `Acquisition de données` `Capteurs` `Étalonnage` `Validation de capteurs`
 
 **Systèmes embarqués**
 
