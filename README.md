@@ -16,10 +16,10 @@
     `Électronique analogique et numérique` `Instrumentation` `Acquisition de données` `Capteurs` `Étalonnage` `Validation de capteurs`
 
 **Systèmes embarqués**
-                                                                    `Arduino` `STM32` `C167` `C` `C++` `Assembleur` `UART` `SPI` `CAN`
+`Arduino` `STM32` `C167` `C` `C++` `Assembleur` `UART` `SPI` `CAN`
 
 **FPGA & logique numérique**
-                                                                                             `FPGA` `Quartus`
+ `FPGA` `Quartus`
 
 **Outils & logiciels**
                                  `MATLAB/Simulink` `LTspice` `KiCad` `Multisim` `Qelectrotech` `Arduino IDE` `Keil uVision` `Quartus`
