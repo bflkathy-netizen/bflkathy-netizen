@@ -3,7 +3,9 @@
 🎓 Étudiante en Master 1 EEEA (Électronique, Instrumentation et Informatique Embarquée) à l'Université Claude Bernard Lyon 1
 
 🔬 Intéressée par l'électronique, l'instrumentation, l'automatisme et les systèmes embarqués
+
 🎯 Recherche un stage du 5 avril au 21 mai 2027, prolongeable jusqu'au 28 août
+
 📍 Villeurbanne, Lyon
 
 ---
@@ -11,21 +13,27 @@
 ## 🛠️ Compétences techniques
 
 **Électronique**
+
 `Électronique analogique et numérique` `Instrumentation` `Acquisition de données` `Capteurs` `Étalonnage` `Validation de capteurs`
 
 **Systèmes embarqués**
+
 `Arduino` `STM32` `C167` `C` `C++` `Assembleur` `UART` `SPI` `CAN`
 
 **FPGA & logique numérique**
+
 `FPGA` `Quartus`
 
 **Outils & logiciels**
+
 `MATLAB/Simulink` `LTspice` `KiCad` `Multisim` `Qelectrotech` `Arduino IDE` `Keil uVision` `Quartus`
 
 **Automatique**
+
 `Asservissement et régulation` `Modélisation de systèmes` `Débogage système`
 
 **Langues**
+
 Français · Kabyle · Anglais (C1) · Arabe (C1)
 
 ---
