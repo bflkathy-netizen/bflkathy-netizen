@@ -1,6 +1,7 @@
 # 👋 Bonjour, je suis Kathy
 
 🎓 Étudiante en Master 1 EEEA (Électronique, Instrumentation et Informatique Embarquée) à l'Université Claude Bernard Lyon 1
+
 🔬 Intéressée par l'électronique, l'instrumentation, l'automatisme et les systèmes embarqués
 🎯 Recherche un stage du 5 avril au 21 mai 2027, prolongeable jusqu'au 28 août
 📍 Villeurbanne, Lyon
